@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main_layout_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="30dp"
+    android:background="#F4F7FA"
+    tools:context=".MainActivity">
+
+    <TextView
+        android:id="@+id/txt_title_main"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Welcome Back"
+        android:textSize="32sp"
+        android:textStyle="bold"
+        android:textColor="#283593"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="80dp"/>
+
+    <TextView
+        android:id="@+id/txt_subtitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/txt_title_main"
+        android:layout_centerHorizontal="true"
+        android:text="Sign in to continue your journey"
+        android:textColor="#78909C"
+        android:textSize="14sp" />
+
+    <EditText
+        android:id="@+id/input_user_email"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:layout_below="@id/txt_subtitle"
+        android:layout_marginTop="60dp"
+        android:hint="Email Address"
+        android:inputType="textEmailAddress"
+        android:paddingHorizontal="20dp"
+        android:background="@android:drawable/editbox_background_normal" />
+
+    <com.google.android.material.textfield.TextInputLayout
+        android:id="@+id/wrapper_password"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/input_user_email"
+        android:layout_marginTop="20dp"
+        app:passwordToggleEnabled="true"
+        app:hintEnabled="false">
+
+        <com.google.android.material.textfield.TextInputEditText
+            android:id="@+id/input_user_password"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:hint="Password"
+            android:inputType="textPassword"
+            android:paddingHorizontal="20dp"
+            android:background="@android:drawable/editbox_background_normal" />
+    </com.google.android.material.textfield.TextInputLayout>
+
+    <TextView
+        android:id="@+id/btn_forgot_pwd"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/wrapper_password"
+        android:layout_alignParentEnd="true"
+        android:layout_marginTop="15dp"
+        android:text="Forgot Password?"
+        android:textColor="#3949AB"
+        android:textStyle="bold" />
+
+    <Button
+        android:id="@+id/btn_action_login"
+        android:layout_width="match_parent"
+        android:layout_height="58dp"
+        android:layout_below="@id/btn_forgot_pwd"
+        android:layout_marginTop="40dp"
+        android:backgroundTint="#283593"
+        android:text="LOGIN"
+        android:textSize="16sp"
+        app:cornerRadius="15dp"
+        android:elevation="4dp" />
+
+    <TextView
+        android:id="@+id/txt_footer_signup"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:layout_centerHorizontal="true"
+        android:layout_marginBottom="20dp"
+        android:text="New user? Create Account"
+        android:textColor="#546E7A"
+        android:textSize="13sp" />
+
+</RelativeLayout>
